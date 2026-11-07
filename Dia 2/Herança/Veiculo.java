@@ -1,3 +1,4 @@
+package Herança;
 public class Veiculo {
     String marca;
     String modelo;

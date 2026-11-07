@@ -1,3 +1,4 @@
+package Herança;
 public class Animal {
     String nome;
 
@@ -5,5 +6,5 @@ public class Animal {
         this.nome = nome;
     }
 
-    
+
 }

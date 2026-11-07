@@ -1,3 +1,4 @@
+package Herança;
 public class Pessoa {
     String nome;
     int idade;

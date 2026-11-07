@@ -1,3 +1,4 @@
+package Herança;
 public class Cachorro extends Animal{
     
     public Cachorro(String nome){

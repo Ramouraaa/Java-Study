@@ -1,3 +1,4 @@
+package Herança;
 public class Funcionario {
     String nome;
     int salario;
