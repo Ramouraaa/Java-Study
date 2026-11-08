@@ -1,3 +1,4 @@
+package Abstracao_Em_Java;
 public abstract class Funcionario {
     String nome;
     double salario;

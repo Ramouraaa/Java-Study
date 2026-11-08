@@ -1,3 +1,4 @@
+package Abstracao_Em_Java;
 public class Moto extends Veiculo{
     
     public Moto(String marca, String modelo){

@@ -1,3 +1,4 @@
+package Abstracao_Em_Java;
 public class Gerente extends Funcionario{
     
     public Gerente(String nome, double salario){

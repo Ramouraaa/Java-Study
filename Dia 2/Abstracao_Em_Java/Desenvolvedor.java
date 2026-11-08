@@ -1,3 +1,4 @@
+package Abstracao_Em_Java;
 public class Desenvolvedor extends Funcionario {
     
     public Desenvolvedor(String nome, double salario){
