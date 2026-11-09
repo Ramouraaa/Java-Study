@@ -1,3 +1,4 @@
+package Interface;
 public class Vaca implements Animal{
 
     @Override 

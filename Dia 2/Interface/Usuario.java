@@ -1,3 +1,4 @@
+package Interface;
 public class Usuario implements Autentificavel, Notificavel{
     String senha;
 
