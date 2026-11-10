@@ -1,3 +1,4 @@
+package Array;
 public class Nota {
     double[] notas = {6.5, 7.3, 8.2, 4.9, 5.8};
 

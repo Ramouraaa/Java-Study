@@ -1,3 +1,4 @@
+package Array;
 public class Main {
     public static void main(String[] args){
         Produto[] produtos = new Produto[5];

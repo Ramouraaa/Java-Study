@@ -1,3 +1,4 @@
+package Array;
 public class Produto {
     String nome;
     double preco;

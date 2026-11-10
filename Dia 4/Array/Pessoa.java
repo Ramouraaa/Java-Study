@@ -1,3 +1,4 @@
+package Array;
 public class Pessoa {
     String nome;
     int idade;

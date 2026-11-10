@@ -1,3 +1,4 @@
+package Array;
 public class MaxMin {
     int[] numeros = {7, 2, 5, 14, 11, 3, 8, 4};
     private int maior;
