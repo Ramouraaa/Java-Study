@@ -1,3 +1,4 @@
+package arraylist_foreach;
 public class Aluno {
     String nome;
     double nota;

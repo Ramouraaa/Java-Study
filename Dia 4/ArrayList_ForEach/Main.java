@@ -1,3 +1,4 @@
+package arraylist_foreach;
 import java.util.ArrayList;
 import java.util.Scanner;
 

@@ -1,3 +1,4 @@
+package arraylist_foreach;
 public class Produto {
     String nome;
     double preco;
