@@ -1,3 +1,4 @@
+package TratamentoExcecao;
 import java.util.Scanner;
 public class Exercicio2 {
     int[] numeros = new int[5];

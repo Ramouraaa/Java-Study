@@ -1,3 +1,4 @@
+package TratamentoExcecao;
 public class Exercicio1 {
 
     public void divisao(int numero1, int numero2){
