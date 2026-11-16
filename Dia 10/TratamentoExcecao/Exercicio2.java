@@ -5,11 +5,13 @@ public class Exercicio2 {
 
     public void adicionarNumero(){
         try{
-            System.out.println("Posicao: ");
+            System.out.print("Posicao: ");
             int indice = scanner.nextInt();
 
-            System.out.println("Numero: ");
+            System.out.print("Numero: ");
             int numero = scanner.nextInt();
+
+
 
             numeros[indice] = numero;
 
@@ -21,4 +23,10 @@ public class Exercicio2 {
         }
         
     }
+    
+    //Teste no Main
+    /* 
+    Exercicio2 exercicio2 = new Exercicio2();
+
+    exercicio2.adicionarNumero(); */
 }
