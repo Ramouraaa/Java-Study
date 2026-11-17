@@ -1,3 +1,4 @@
+package RecordsConstrutoresValidacoes;
 public record Exercicio2(String nome, double preco) {
 
     public Exercicio2(String nome){
