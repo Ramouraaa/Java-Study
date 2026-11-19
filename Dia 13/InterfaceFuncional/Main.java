@@ -1,3 +1,4 @@
+package InterfaceFuncional;
 public class Main {
     public static void main(String[] args){
         Calculadora soma = (a, b) -> System.out.println(a + b);
