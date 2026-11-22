@@ -8,7 +8,7 @@ public class Exercicio2 {
 
     public void descontoPreco(int percentual){
         precos.stream()
-            .map(preco -> preco * 0.90)
+            .map(preco -> preco * (100 - percentual) / 100)
             .forEach(preco -> System.out.println(preco));
     }
 }
