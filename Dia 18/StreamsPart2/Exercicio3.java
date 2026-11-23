@@ -1,3 +1,4 @@
+package StreamsPart2;
 public record Exercicio3(String nome, double nota) {
     
     public String getNome(){
