@@ -1,3 +1,4 @@
+package StreamReduce;
 public record Exercicio4(String nome, double nota) {
     
     public double getNota(){
