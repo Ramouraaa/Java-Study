@@ -1,3 +1,4 @@
+package Optional;
 public record Exercicio3(String nome, double nota) {
     
     public String getNome(){
